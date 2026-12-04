@@ -1,60 +1,84 @@
 # C Lexical Analyzer
 
-A simple **Lexical Analyzer written in C**. The program reads a C source file, identifies its lexemes, classifies them into token types, and displays the results in a formatted table.
+## Overview
+
+A **Lexical Analyzer implemented in C** that reads a source code file and converts it into a sequence of tokens. It scans the input character by character, identifies lexemes, and classifies them into their respective token categories.
+
+The analyzer displays the line number, column number, lexeme, and token type in a structured tabular format.
 
 ## Features
 
-- Reads a C source file supplied through the command line.
-- Identifies and classifies common C tokens.
-- Displays the **line number**, **column number**, **lexeme**, and **token type**.
-- Handles examples of:
-  - Preprocessor directives
-  - Keywords and identifiers
-  - Integer constants
-  - String literals
-  - Assignment, arithmetic, and relational operators
-  - Brackets and statement terminators
-- Writes the lexical analysis output to `text.txt`.
-- Does not generate a `token.csv` file.
+- Reads C source code from an input file.
+- Identifies and classifies different types of tokens.
+- Tracks the line number and column number of each lexeme.
+- Recognizes keywords, identifiers, constants, operators, and special symbols.
+- Handles preprocessor directives.
+- Recognizes string literals.
+- Handles single-line and multi-line comments.
+- Displays token information in a formatted table.
+- Stores the lexical analysis output in `text.txt`.
+- Accepts input filenames through command-line arguments.
 
-## Project Files
+## Token Categories
+
+The lexical analyzer identifies the following token categories:
+
+| Token Category | Examples |
+|---|---|
+| Preprocessor | `#include <stdio.h>` |
+| Keywords | `int`, `if`, `else`, `return` |
+| Identifiers | `main`, `sum`, `x`, `y` |
+| Integer Constants | `10`, `15`, `5` |
+| Floating Constants | `5.5`, `3.14` |
+| Character Constants | `'A'`, `'B'` |
+| String Literals | `"Hello World"` |
+| Arithmetic Operators | `+`, `-`, `*`, `/` |
+| Relational Operators | `>`, `<`, `==`, `!=` |
+| Logical Operators | `&&`, `||`, `!` |
+| Assignment Operators | `=`, `+=`, `-=` |
+| Special Symbols | `(`, `)`, `{`, `}` |
+| Terminators | `;` |
+
+## Project Structure
 
 ```text
 Lexical_Analyzer/
-├── main.c
-├── lexer.c
-├── lexer.h
-├── token.h
-├── sample.c
-└── text.txt          # Generated output
+│
+├── main.c          # Main function and file handling
+├── lexer.c         # Lexical analysis implementation
+├── lexer.h         # Lexer function declarations
+├── token.h         # Token definitions and declarations
+├── sample.c        # Sample input C program
+└── text.txt        # Generated lexical analysis output
 ```
 
 ## Requirements
 
-- GCC compiler
-- Linux, WSL, or another environment with a C compiler
+- GCC Compiler
+- Linux / Ubuntu / WSL environment
+- Basic knowledge of C programming
 
 ## Compilation
 
-Compile the source files:
+Compile the project using GCC:
 
 ```bash
-gcc main.c lexer.c -o a.out
+gcc main.c lexer.c
 ```
 
-## Run
+## Execution
 
-Pass the C source file as a command-line argument:
+Run the executable by providing a C source file as a command-line argument:
 
 ```bash
 ./a.out sample.c
 ```
 
-Replace `sample.c` with the name or path of another C source file.
+The lexical analyzer processes the input file and displays the identified tokens in the terminal.
+
+The output is also stored in `text.txt`.
 
 ## Sample Input
-
-The following sample program is used to test the lexical analyzer:
 
 ```c
 #include <stdio.h>
@@ -70,11 +94,11 @@ int main()
 
     if (sum > 10)
     {
-        printf("Sum is greater\\n");
+        printf("Sum is greater\n");
     }
     else
     {
-        printf("Sum is smaller\\n");
+        printf("Sum is smaller\n");
     }
 
     return 0;
@@ -83,29 +107,27 @@ int main()
 
 ## Screenshots
 
-### Sample C source code
+### Sample C Source Code
 
-### Lexical analyzer output — first part
+### 1. Lexical Analyzer Output – First Part
 
-<img width="1003" height="757" alt="Screenshot 2026-12-04 100026" src="https://github.com/user-attachments/assets/0f867ddc-b1a8-412a-9e17-127b0e051776" />
+<img width="1003" alt="Lexical Analyzer Output - First Part" src="https://github.com/user-attachments/assets/0f867ddc-b1a8-412a-9e17-127b0e051776" />
 
-### Lexical analyzer output — remaining tokens
+### 2. Lexical Analyzer Output – Remaining Tokens
 
-<img width="1021" height="562" alt="Screenshot 2026-12-04 100047" src="https://github.com/user-attachments/assets/1479d361-2a61-4db5-80dc-fe137194b81d" />
-
+<img width="1021" alt="Lexical Analyzer Output - Remaining Tokens" src="https://github.com/user-attachments/assets/1479d361-2a61-4db5-80dc-fe137194b81d" />
 
 ## Output Format
 
-The analyzer displays tokens in a table with these columns:
+The lexical analyzer displays the results in the following format:
 
 | Column | Description |
 |---|---|
-| Line | Line number where the lexeme appears |
-| Col | Column number where the lexeme begins |
-| Lexeme | Actual token text |
-| Type | Token category identified by the lexer |
+| Line | Line number of the lexeme in the source file |
+| Col | Column number where the lexeme appears |
+| Lexeme | Actual character sequence identified |
+| Type | Classification of the identified token |
 
 ## Author
 
-**Anisha Anil Kadam**  
-
+**Name:** Anisha Anil Kadam  

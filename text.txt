@@ -1,0 +1,55 @@
+
+╔═══════╦═══════╦═════════════════════════════════════╦════════════════════════╗
+║ Line  ║ Col   ║ Lexeme                              ║ Type                   ║
+╠═══════╬═══════╬═════════════════════════════════════╬════════════════════════╣
+║ 1     ║ 1     ║ #include <stdio.h>                  ║ PREPROCESSOR           ║
+║ 3     ║ 1     ║ int                                 ║ KEYWORD                ║
+║ 3     ║ 5     ║ main                                ║ IDENTIFIER             ║
+║ 3     ║ 9     ║ (                                   ║ OPEN BRACKET           ║
+║ 3     ║ 10    ║ )                                   ║ CLOSE BRACKET          ║
+║ 4     ║ 1     ║ {                                   ║ OPEN BRACKET           ║
+║ 5     ║ 5     ║ int                                 ║ KEYWORD                ║
+║ 5     ║ 9     ║ x                                   ║ IDENTIFIER             ║
+║ 5     ║ 11    ║ =                                   ║ ASSIGNMENT OPERATOR    ║
+║ 5     ║ 13    ║ 15                                  ║ INTEGER CONSTANT       ║
+║ 5     ║ 15    ║ ;                                   ║ TERMINATOR             ║
+║ 6     ║ 5     ║ int                                 ║ KEYWORD                ║
+║ 6     ║ 9     ║ y                                   ║ IDENTIFIER             ║
+║ 6     ║ 11    ║ =                                   ║ ASSIGNMENT OPERATOR    ║
+║ 6     ║ 13    ║ 5                                   ║ INTEGER CONSTANT       ║
+║ 6     ║ 14    ║ ;                                   ║ TERMINATOR             ║
+║ 7     ║ 5     ║ int                                 ║ KEYWORD                ║
+║ 7     ║ 9     ║ sum                                 ║ IDENTIFIER             ║
+║ 7     ║ 12    ║ ;                                   ║ TERMINATOR             ║
+║ 10    ║ 5     ║ sum                                 ║ IDENTIFIER             ║
+║ 10    ║ 9     ║ =                                   ║ ASSIGNMENT OPERATOR    ║
+║ 10    ║ 11    ║ x                                   ║ IDENTIFIER             ║
+║ 10    ║ 13    ║ +                                   ║ ARITHMETIC OPERATOR    ║
+║ 10    ║ 15    ║ y                                   ║ IDENTIFIER             ║
+║ 10    ║ 16    ║ ;                                   ║ TERMINATOR             ║
+║ 12    ║ 5     ║ if                                  ║ KEYWORD                ║
+║ 12    ║ 8     ║ (                                   ║ OPEN BRACKET           ║
+║ 12    ║ 9     ║ sum                                 ║ IDENTIFIER             ║
+║ 12    ║ 13    ║ >                                   ║ RELATIONAL OPERATOR    ║
+║ 12    ║ 15    ║ 10                                  ║ INTEGER CONSTANT       ║
+║ 12    ║ 17    ║ )                                   ║ CLOSE BRACKET          ║
+║ 13    ║ 5     ║ {                                   ║ OPEN BRACKET           ║
+║ 14    ║ 9     ║ printf                              ║ IDENTIFIER             ║
+║ 14    ║ 15    ║ (                                   ║ OPEN BRACKET           ║
+║ 14    ║ 16    ║ "Sum is greater\n"                  ║ STRING LITERAL         ║
+║ 14    ║ 34    ║ )                                   ║ CLOSE BRACKET          ║
+║ 14    ║ 35    ║ ;                                   ║ TERMINATOR             ║
+║ 15    ║ 5     ║ }                                   ║ CLOSE BRACKET          ║
+║ 16    ║ 5     ║ else                                ║ KEYWORD                ║
+║ 17    ║ 5     ║ {                                   ║ OPEN BRACKET           ║
+║ 18    ║ 9     ║ printf                              ║ IDENTIFIER             ║
+║ 18    ║ 15    ║ (                                   ║ OPEN BRACKET           ║
+║ 18    ║ 16    ║ "Sum is smaller\n"                  ║ STRING LITERAL         ║
+║ 18    ║ 34    ║ )                                   ║ CLOSE BRACKET          ║
+║ 18    ║ 35    ║ ;                                   ║ TERMINATOR             ║
+║ 19    ║ 5     ║ }                                   ║ CLOSE BRACKET          ║
+║ 21    ║ 5     ║ return                              ║ KEYWORD                ║
+║ 21    ║ 12    ║ 0                                   ║ INTEGER CONSTANT       ║
+║ 21    ║ 13    ║ ;                                   ║ TERMINATOR             ║
+║ 22    ║ 1     ║ }                                   ║ CLOSE BRACKET          ║
+╚═══════╩═══════╩═════════════════════════════════════╩════════════════════════╝
